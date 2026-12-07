@@ -1,0 +1,14 @@
+{
+  "name": "python-docstrings",
+  "owner": { "name": "eXistenZKing" },
+  "metadata": {
+    "description": "Python docstring skill for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "python-docstrings",
+      "source": "./",
+      "description": "Add or rewrite accurate, concise Google-style Python docstrings."
+    }
+  ]
+}

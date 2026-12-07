@@ -1,0 +1,10 @@
+{
+  "name": "python-docstrings",
+  "version": "2.0.0",
+  "description": "Add or rewrite accurate, concise Google-style Python docstrings, with a check that only docstrings changed.",
+  "author": { "name": "eXistenZKing" },
+  "homepage": "https://github.com/eXistenZKing/python-docstrings-skill",
+  "repository": "https://github.com/eXistenZKing/python-docstrings-skill",
+  "license": "MIT",
+  "keywords": ["python", "docstrings", "pep257", "google-style", "documentation"]
+}
